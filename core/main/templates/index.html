@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    {% load static %}
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Django Website</title>
+
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+
+<body>
+
+    <div class="sidebar">
+        <h2>My<span>Website</span></h2>
+
+        <nav>
+            <a href="/" class="active">Home</a>
+            <a href="/admin/">Admin Panel</a>
+        </nav>
+
+        <div class="sidebar-bottom">
+            Django Classic Project
+        </div>
+    </div>
+
+    <main class="main-content">
+
+        <header class="topbar">
+            <div>
+                <h1>Dashboard</h1>
+                <p>Welcome to my Django Classic website</p>
+            </div>
+
+            <div class="profile">
+                <div class="avatar">N</div>
+                <span>Administrator</span>
+            </div>
+        </header>
+
+        <section class="panel">
+            <h2>Welcome!</h2>
+            <p>
+                This is my first Django Classic project.
+                I am learning Django step by step.
+            </p>
+        </section>
+
+        <footer>
+            © 2026 MyWebsite — Built with Django Classic
+        </footer>
+
+    </main>
+
+</body>
+</html>
